@@ -1,0 +1,14 @@
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Core.exe
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\appsettings.Development.json
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\appsettings.json
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Core.dll
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Core.deps.json
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Core.runtimeconfig.json
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Core.pdb
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Microsoft.OpenApi.dll
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Quartz.dll
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Quartz.Extensions.DependencyInjection.dll
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Quartz.Extensions.Hosting.dll
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\isna.muarofah\source\repos\ConsoleApp\out\Swashbuckle.AspNetCore.SwaggerUI.dll
